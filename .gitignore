@@ -1,0 +1,17 @@
+﻿.venv/
+Models/
+Logs/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+*.log
+*.bak
+.vscode/
+
+# Voice datasets
+Voice/wake_dataset/
+Voice/wake_dataset.zip
